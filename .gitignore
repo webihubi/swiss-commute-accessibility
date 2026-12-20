@@ -221,3 +221,10 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Projet SCA : données lourdes, jamais sur GitHub
+data/raw/
+*.zip
+*.pbf
+*.obj
